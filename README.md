@@ -1,10 +1,8 @@
 # Multi-Head Attention
 
-This repo is not a tutorial nor an article and I don't expect anyone to treat it as such. They are just for documenting my learning journey of each NLP concept.
-
----
-
 This repo demonstrates multi-head attention, the core mechanism inside the Transformer architecture. The goal is to understand what it actually does, why it uses multiple heads instead of one, and what each piece of the math is responsible for.
+
+Note: This repository is not a tutorial nor an article and I don't expect anyone to treat it as such. They are just for documenting my learning journey of each NLP concept.
 
 ## What is attention?
 
@@ -75,6 +73,4 @@ The animation steps through each of these stages with a caption, so you can foll
 
 The code uses numpy only, no PyTorch or frameworks. The weights are random and the sentence is a toy example. The point is not to train anything but to see the shapes, the math, and the data flow clearly.
 
----
-
-Once more, this repo is not a tutorial nor an article. It is just a record of how I understood multi-head attention while learning it.
+Once more, this repo is not a tutorial nor an article. It is just a record that I showed up 🙂. See you in the next 👋
